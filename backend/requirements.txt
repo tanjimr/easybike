@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+PyMySQL
+pydantic>=2
+bcrypt
+PyJWT
+python-dotenv
+certifi
